@@ -2,7 +2,7 @@
 
 To make the map display user-friendly names, you need to provide display-names. The best way to do this is through the use of `lang` files.
 
-In minecraft, `lang` files are part of resourcepacks, located in `assets/lang/`. The datapack map supports opening resource packs separately to load those `lang` files. However, if you prefer you can also include an `assets/lang/` folder with your datapack.
+In minecraft, `lang` files are part of resourcepacks, located in `assets/lang/`. The datapack map supports opening resource packs separately to load those `lang` files. However, if you prefer you can also include an `assets/lang/` folder with your datapack. (If you make a mod, you are probably doing this anyways.)
 
 The most important language is `en_us` since other languages fall back to this language if no translation is provided.
 
