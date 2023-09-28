@@ -27,4 +27,4 @@ In all these cases `<path>` has `/` replaced with `.`
 ```
 
 ### Alternative
-If you don't want to use `lang` files, you can also specify the name inside the `biome_colors.json` and `structure_icons.json` files. See here.
+If you don't want to use `lang` files, you can also specify the name inside the `biome_colors.json` and `structure_icons.json` files. See  [Biome and Structure Metadata](Biome-and-Structure-Metadata). However, the use of language files is recommended.
