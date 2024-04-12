@@ -52,3 +52,5 @@ Note that you can specify the color of any structure, including structures not d
 Structures that should never be shown on a map, can be hidden using the `c:hidden_from_displayers` convention tag. These structures will not show up in the list of structures to enable. If you have technical/internal structures that aren't visible in survival gameplay, you should add them to this tag. You do not need to specify icons for these structures.
 
 For versions of Minecraft prior to 1.20.5, use the `c:hide_from_map` tag instead.
+
+*Note: To hide structures specifically from the "Minecraft Datapack Map", you can also use the `jacobsjo:hidden_from_map` tag.*
