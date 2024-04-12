@@ -49,6 +49,6 @@ Create a file `c/worldgen/structure_icons.json` specifying the icons. Icons can 
 Note that you can specify the color of any structure, including structures not defined by your mod. The use of language files is recommended over the `name` field. 
 
 ### Tags
-Maps might give the user a menu to enable and disable structures. To control this behavior, use the following 2 `worldgen/structure` tags:
-- `c:display_on_map_by_default`: Specifies structures that should be enabled by default, without manual selection by the user. The user might still be able to disable the structures.
-- `c:hide_on_map`: Specifies structures that should never be shown on a map. These structures will not show up in the list of structures to enable. If you have technical/internal structures that aren't visible in survival gameplay, you should add them to this tag. You do not need to specify icons for these structures.
+Structures that should never be shown on a map, can be hidden using the `c:hidden_from_displayers` convention tag. These structures will not show up in the list of structures to enable. If you have technical/internal structures that aren't visible in survival gameplay, you should add them to this tag. You do not need to specify icons for these structures.
+
+For versions of Minecraft prior to 1.20.5, use the `c:hide_from_map` tag instead.
