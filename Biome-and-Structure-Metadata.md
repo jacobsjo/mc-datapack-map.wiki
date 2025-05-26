@@ -26,7 +26,7 @@ Create a file `data/c/worldgen/biome_colors.json` specifying the color of each b
 Note that you can specify the color of any biome, including biomes not defined by your mod. The use of language files is recommended over the `name` field. 
 
 ### Tags
-Some maps might additionally make use of biome tags to classify biomes. Please make sure your biomes are in the correct tags, see [Fabric contention tags](https://github.com/FabricMC/fabric/tree/8cafc1423557e2c32f925a899af026559e78ef6c/fabric-convention-tags-v1/src/generated/resources/data/c/tags/worldgen/biome) and [Forge tags](https://github.com/MinecraftForge/MinecraftForge/tree/1.20.x/src/generated/resources/data/forge/tags/worldgen/biome). Especially make sure to put cave biomes in `c:caves` and/or `forge:is_cave`
+Some maps might additionally make use of biome tags to classify biomes. Please make sure your biomes are in the correct tags, see [Contention tags](https://github.com/FabricMC/fabric/tree/1.21.5/fabric-convention-tags-v2/src/generated/resources/data/c/tags/worldgen/biome). Especially make sure to put cave biomes in `c:is_cave`
 
 
 Structures
